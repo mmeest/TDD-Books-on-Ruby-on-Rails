@@ -1,25 +1,8 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+https://www.microverse.org/blog/using-test-driven-development-to-understand-the-mvc-in-ruby-on-rails
 
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
+https://www.youtube.com/watch?v=bcvTydVBfdo&t=842s
 
 * ...
 # TDD-Books-on-Ruby-on-Rails
